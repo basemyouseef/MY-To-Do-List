@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/my-todolist/static/css/main.232c5932.css",
+    "main.js": "/my-todolist/static/js/main.f96320c7.js",
+    "static/js/453.098d5e90.chunk.js": "/my-todolist/static/js/453.098d5e90.chunk.js",
+    "static/media/logo.svg": "/my-todolist/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/my-todolist/index.html",
+    "main.232c5932.css.map": "/my-todolist/static/css/main.232c5932.css.map",
+    "main.f96320c7.js.map": "/my-todolist/static/js/main.f96320c7.js.map",
+    "453.098d5e90.chunk.js.map": "/my-todolist/static/js/453.098d5e90.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.232c5932.css",
+    "static/js/main.f96320c7.js"
+  ]
+}
